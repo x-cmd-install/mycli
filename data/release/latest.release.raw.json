@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/dbcli/mycli/releases/461818611",
-  "assets_url": "https://api.github.com/repos/dbcli/mycli/releases/461818611/assets",
-  "upload_url": "https://uploads.github.com/repos/dbcli/mycli/releases/461818611/assets{?name,label}",
-  "html_url": "https://github.com/dbcli/mycli/releases/tag/v2.32.2",
-  "id": 461818611,
+  "url": "https://api.github.com/repos/dbcli/mycli/releases/466116235",
+  "assets_url": "https://api.github.com/repos/dbcli/mycli/releases/466116235/assets",
+  "upload_url": "https://uploads.github.com/repos/dbcli/mycli/releases/466116235/assets{?name,label}",
+  "html_url": "https://github.com/dbcli/mycli/releases/tag/v2.32.3",
+  "id": 466116235,
   "author": {
     "login": "rolandwalker",
     "id": 727482,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAf6F6s4bhsrz",
-  "tag_name": "v2.32.2",
+  "node_id": "RE_kwDOAf6F6s4byF6L",
+  "tag_name": "v2.32.3",
   "target_commitish": "main",
-  "name": "v2.32.2",
+  "name": "v2.32.3",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-28T19:51:23Z",
-  "updated_at": "2026-11-28T19:52:35Z",
-  "published_at": "2026-11-28T19:52:35Z",
+  "created_at": "2026-12-02T10:08:25Z",
+  "updated_at": "2026-12-02T10:09:06Z",
+  "published_at": "2026-12-02T10:09:06Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/dbcli/mycli/tarball/v2.32.2",
-  "zipball_url": "https://api.github.com/repos/dbcli/mycli/zipball/v2.32.2",
-  "body": "## What's Changed\r\n* Bump astral-sh/setup-uv from 10.3.3 to 10.4.0 by @dependabot[bot] in https://github.com/dbcli/mycli/pull/2471\r\n* Honor the LLM sample size limit for short fields by @pcbeingused333 in https://github.com/dbcli/mycli/pull/2472\r\n* Give the destructive warning for a DELETE or UPDATE after a WITH clause by @zzoraemon043 in https://github.com/dbcli/mycli/pull/2473\r\n* fix(batch): ignore a UTF-8 byte order mark at the start of a --batch or /source file by @goranai in https://github.com/dbcli/mycli/pull/2475\r\n* fix: replace undecodable bytes in /pipe_once command output by @pcbeingused333 in https://github.com/dbcli/mycli/pull/2476\r\n* Remove temporary `pyyaml` dependency pin by @rolandwalker in https://github.com/dbcli/mycli/pull/2477\r\n* Allow quit; and exit; in sandbox mode by @minilan677-netizen in https://github.com/dbcli/mycli/pull/2478\r\n* Prepare changelog for release v2.32.2 by @rolandwalker in https://github.com/dbcli/mycli/pull/2479\r\n\r\n## New Contributors\r\n* @minilan677-netizen made their first contribution in https://github.com/dbcli/mycli/pull/2478\r\n\r\n**Full Changelog**: https://github.com/dbcli/mycli/compare/v2.32.1...v2.32.2",
-  "mentions_count": 6
+  "tarball_url": "https://api.github.com/repos/dbcli/mycli/tarball/v2.32.3",
+  "zipball_url": "https://api.github.com/repos/dbcli/mycli/zipball/v2.32.3",
+  "body": "## What's Changed\r\n* Fix `.|` transforms for columns that start with many NULLs by @leninworld in https://github.com/dbcli/mycli/pull/2483\r\n* Spellcheck markdown files and `~/.myclirc` commentary by @rolandwalker in https://github.com/dbcli/mycli/pull/2484\r\n* Read a # comment with no space after it as a comment by @goranai in https://github.com/dbcli/mycli/pull/2481\r\n* End a statement at \\G or \\g in batch input by @jayhemnani9910 in https://github.com/dbcli/mycli/pull/2485\r\n* Update `cli_helpers` dependency to v2.15.6 by @rolandwalker in https://github.com/dbcli/mycli/pull/2487\r\n* Prepare changelog for release v2.32.3 by @rolandwalker in https://github.com/dbcli/mycli/pull/2488\r\n\r\n## New Contributors\r\n* @leninworld made their first contribution in https://github.com/dbcli/mycli/pull/2483\r\n\r\n**Full Changelog**: https://github.com/dbcli/mycli/compare/v2.32.2...v2.32.3",
+  "mentions_count": 4
 }
