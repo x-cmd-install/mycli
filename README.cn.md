@@ -14,11 +14,11 @@ x install mycli
 
 ## 代码洞察
 
-合计: **47,047** 行代码（覆盖前 5 种语言、共 **177** 个文件）。
+合计: **47,406** 行代码（覆盖前 5 种语言、共 **177** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 46,506 | 733 | 11,426 | 166 |
+| Python | 46,865 | 737 | 11,478 | 166 |
 | Gherkin | 239 | 6 | 43 | 8 |
 | Toml | 158 | 1 | 23 | 1 |
 | Fish | 116 | 2 | 14 | 1 |
@@ -26,13 +26,13 @@ x install mycli
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.5 / 10**
+总评分: **5.6 / 10**
 
 评分最低的几项:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -42,43 +42,27 @@ x install mycli
 
 ## 发布
 
-- **最新版本**: `v2.32.2` (2026-11-28)
-- **最近提交**: 2026-11-30
+- **最新版本**: `v2.32.3` (2026-12-02)
+- **最近提交**: 2026-12-02
 
 ## 流行度
 
-- **Star**: 12,006 · **Fork**: 704 · **开放 issue**: 752 · **贡献者**: 138
+- **Star**: 12,007 · **Fork**: 705 · **开放 issue**: 753 · **贡献者**: 138
 
 ## 累计统计
 
-- **发布数**: 142 · **已合并 PR**: 1613 · **开放 PR**: 1 · **已关闭 issue**: 752 · **开放 issue**: 0 · **提交数**: 4296
+- **发布数**: 143 · **已合并 PR**: 1618 · **开放 PR**: 0 · **已关闭 issue**: 753 · **开放 issue**: 0 · **提交数**: 4306
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 7 | 70 | 1 | 9 | 0 | 65 |
-| last60d | 2026-10-02 | 20 | 174 | 1 | 10 | 0 | 145 |
-| 90d | 2026-09-02 | 38 | 279 | 1 | 10 | 0 | 270 |
-| last180d | 2026-06-04 | 71 | 540 | 1 | 23 | 0 | 531 |
-| 360d | 2025-12-06 | 100 | 988 | 1 | 59 | 0 | 1007 |
-| last720d | 2024-12-11 | 100 | 1163 | 1 | 88 | 0 | 2360 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mycli) 上共有 **77** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**64** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.32.0` | ⚠️ outdated |
-| Debian 14 | `2.32.0` | ⚠️ outdated |
-| Debian 13 | `1.31.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.54.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
-| Homebrew | `2.32.2` | ✅ latest |
-| Fedora rawhide | `2.32.0` | ⚠️ outdated |
-| Nix unstable | `2.20.0` | ⚠️ outdated |
-| Alpine edge | `1.66.0` | ⚠️ outdated |
+| 30d | 2026-11-02 | 8 | 74 | 0 | 10 | 0 | 70 |
+| last60d | 2026-10-03 | 20 | 151 | 0 | 11 | 0 | 150 |
+| 90d | 2026-09-03 | 38 | 284 | 0 | 11 | 0 | 275 |
+| last180d | 2026-06-05 | 72 | 545 | 0 | 23 | 0 | 536 |
+| 360d | 2025-12-07 | 100 | 993 | 0 | 60 | 0 | 1012 |
+| last720d | 2024-12-12 | 100 | 1167 | 0 | 88 | 0 | 2367 |
 
 ## 改进这些数据
 
@@ -89,4 +73,4 @@ mycli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:06:31Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:49:29Z._
