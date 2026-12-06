@@ -1,3 +1,17 @@
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: mycli
+  binnames:
+    - mycli
+  visiblename: mycli
+  version: 1.31.2
+  origversion: 1.31.2-1
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - lhw@ring0.de
+  categories:
+    - database
 - repo: raspbian_oldstable
   subrepo: main
   srcname: mycli
@@ -12,28 +26,28 @@
     - lhw@ring0.de
   categories:
     - misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: mycli
-  binnames:
-    - mycli
-  visiblename: mycli
-  version: 2.32.0
-  origversion: 2.32.0-1
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - lhw@ring0.de
-  categories:
-    - misc
-- repo: debian_13
-  subrepo: trixie/main
+- repo: raspbian_stable
+  subrepo: main
   srcname: mycli
   binnames:
     - mycli
   visiblename: mycli
   version: 1.31.2
   origversion: 1.31.2-1
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - lhw@ring0.de
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: mycli
+  binnames:
+    - mycli
+  visiblename: mycli
+  version: 2.32.0
+  origversion: 2.32.0-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -157,20 +171,6 @@
     - omni+alpine@hack.org
   licenses:
     - BSD-3-Clause
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: mycli
-  binnames:
-    - mycli
-  visiblename: mycli
-  version: 1.31.2
-  origversion: 1.31.2-1
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - lhw@ring0.de
-  categories:
-    - database
 - repo: alpine_3_22
   subrepo: community
   srcname: mycli
@@ -224,6 +224,32 @@
   licenses:
     - BSD-3-Clause
 - repo: alpine_3_24
+  subrepo: community
+  srcname: mycli
+  binname: mycli-pyc
+  visiblename: mycli-pyc
+  version: 1.66.0
+  origversion: 1.66.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for mycli
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mycli
+  binname: mycli
+  visiblename: mycli
+  version: 1.66.0
+  origversion: 1.66.0-r0
+  status: outdated
+  summary: MySQL CLI with autocompletion and syntax highlighting
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_25
   subrepo: community
   srcname: mycli
   binname: mycli-pyc
@@ -325,14 +351,42 @@
     - lhw@ring0.de
   categories:
     - misc
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: mycli
+  binnames:
+    - mycli
+  visiblename: mycli
+  version: 1.31.2
+  origversion: 1.31.2-1
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - lhw@ring0.de
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
   srcname: mycli
   binnames:
     - mycli
   visiblename: mycli
   version: 2.32.0
   origversion: 2.32.0-1
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - lhw@ring0.de
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: mycli
+  binnames:
+    - mycli
+  visiblename: mycli
+  version: 2.32.3
+  origversion: 2.32.3-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -358,8 +412,8 @@
   binnames:
     - mycli
   visiblename: mycli
-  version: 2.32.0
-  origversion: 2.32.0-1
+  version: 2.32.3
+  origversion: 2.32.3-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -381,21 +435,6 @@
   categories:
     - Unspecified
 - repo: fedora_40
-  subrepo: updates
-  srcname: mycli
-  binnames:
-    - mycli
-    - python3-mycli+ssh
-  visiblename: mycli
-  version: 1.27.2
-  origversion: 1.27.2-1.fc40
-  status: outdated
-  summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: mycli
   binnames:
@@ -405,6 +444,21 @@
   version: 1.27.0
   origversion: 1.27.0-3.fc40
   status: legacy
+  summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: mycli
+  binnames:
+    - mycli
+    - python3-mycli+ssh
+  visiblename: mycli
+  version: 1.27.2
+  origversion: 1.27.2-1.fc40
+  status: outdated
   summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
   licenses:
     - BSD
@@ -471,21 +525,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: mycli
-  binnames:
-    - mycli
-    - python3-mycli+ssh
-  visiblename: mycli
-  version: 1.37.1
-  origversion: 1.37.1-3.fc43
-  status: legacy
-  summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: mycli
   binnames:
@@ -501,34 +540,21 @@
     - LicenseRef-Callaway-BSD
   categories:
     - Unspecified
-- repo: raspbian_stable
-  subrepo: main
+- repo: fedora_43
+  subrepo: release
   srcname: mycli
   binnames:
     - mycli
+    - python3-mycli+ssh
   visiblename: mycli
-  version: 1.31.2
-  origversion: 1.31.2-1
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - lhw@ring0.de
+  version: 1.37.1
+  origversion: 1.37.1-3.fc43
+  status: legacy
+  summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
+  licenses:
+    - LicenseRef-Callaway-BSD
   categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: mycli
-  binnames:
-    - mycli
-  visiblename: mycli
-  version: 2.32.0
-  origversion: 2.32.0-1
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - lhw@ring0.de
-  categories:
-    - misc
+    - Unspecified
 - repo: fedora_44
   subrepo: updates
   srcname: mycli
@@ -561,21 +587,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: updates
-  srcname: mycli
-  binnames:
-    - mycli
-    - python3-mycli+llm
-  visiblename: mycli
-  version: 2.31.0
-  origversion: 2.31.0-1.fc45
-  status: outdated
-  summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
-  licenses:
-    - LicenseRef-Callaway-BSD
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: release
   srcname: mycli
   binnames:
@@ -591,6 +602,21 @@
     - LicenseRef-Callaway-BSD
   categories:
     - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: mycli
+  binnames:
+    - mycli
+    - python3-mycli+llm
+  visiblename: mycli
+  version: 2.31.0
+  origversion: 2.31.0-1.fc45
+  status: outdated
+  summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
+  licenses:
+    - LicenseRef-Callaway-BSD
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: mycli
@@ -598,8 +624,8 @@
     - mycli
     - python3-mycli+llm
   visiblename: mycli
-  version: 2.32.0
-  origversion: 2.32.0-1.fc46
+  version: 2.32.3
+  origversion: 2.32.3-1.fc46
   status: outdated
   summary: Interactive CLI for MySQL Database with auto-completion and syntax highlighting
   licenses:
@@ -636,6 +662,35 @@
     - MIT
   categories:
     - dev-db
+- repo: gnuguix
+  srcname: mycli
+  binname: mycli
+  visiblename: mycli
+  version: 1.37.1
+  origversion: null
+  status: outdated
+  summary: Terminal Client for MySQL with AutoCompletion and Syntax Highlighting
+- repo: homebrew
+  srcname: mycli
+  visiblename: mycli
+  version: 2.32.3
+  origversion: null
+  status: outdated
+  summary: CLI for MySQL with auto-completion and syntax highlighting
+- repo: kali_rolling
+  subrepo: main
+  srcname: mycli
+  binnames:
+    - mycli
+  visiblename: mycli
+  version: 2.32.0
+  origversion: 2.32.0-1
+  status: outdated
+  maintainers:
+    - daniel@debian.org
+    - lhw@ring0.de
+  categories:
+    - misc
 - repo: liguros_stable
   srcname: dev-db/mycli
   visiblename: dev-db/mycli
@@ -780,6 +835,17 @@
     - johannes@js-webcoding.de
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: mycli
+  visiblename: mycli
+  version: 2.20.0
+  origversion: null
+  status: outdated
+  summary: Command-line interface for MySQL
+  maintainers:
+    - johannes@js-webcoding.de
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: mycli
   visiblename: mycli
@@ -849,7 +915,7 @@
   srcname: mycli
   binname: mycli
   visiblename: mycli
-  version: 2.32.2
+  version: 2.33.0
   origversion: null
   status: newest
   summary: CLI for MySQL/MariaDB with auto-completion and syntax highlighting
@@ -984,8 +1050,8 @@
   binnames:
     - mycli
   visiblename: mycli
-  version: 2.30.3
-  origversion: 2.30.3-1
+  version: 2.32.0
+  origversion: 2.32.0-1
   status: outdated
   maintainers:
     - daniel@debian.org
@@ -1001,32 +1067,3 @@
   summary: free software
   licenses:
     - 3-clause BSD License
-- repo: gnuguix
-  srcname: mycli
-  binname: mycli
-  visiblename: mycli
-  version: 1.37.1
-  origversion: null
-  status: outdated
-  summary: Terminal Client for MySQL with AutoCompletion and Syntax Highlighting
-- repo: homebrew
-  srcname: mycli
-  visiblename: mycli
-  version: 2.32.2
-  origversion: null
-  status: newest
-  summary: CLI for MySQL with auto-completion and syntax highlighting
-- repo: kali_rolling
-  subrepo: main
-  srcname: mycli
-  binnames:
-    - mycli
-  visiblename: mycli
-  version: 2.31.0
-  origversion: 2.31.0-1
-  status: outdated
-  maintainers:
-    - daniel@debian.org
-    - lhw@ring0.de
-  categories:
-    - misc
