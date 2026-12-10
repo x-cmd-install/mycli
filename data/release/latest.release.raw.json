@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/dbcli/mycli/releases/470388519",
-  "assets_url": "https://api.github.com/repos/dbcli/mycli/releases/470388519/assets",
-  "upload_url": "https://uploads.github.com/repos/dbcli/mycli/releases/470388519/assets{?name,label}",
-  "html_url": "https://github.com/dbcli/mycli/releases/tag/v2.33.0",
-  "id": 470388519,
+  "url": "https://api.github.com/repos/dbcli/mycli/releases/475087078",
+  "assets_url": "https://api.github.com/repos/dbcli/mycli/releases/475087078/assets",
+  "upload_url": "https://uploads.github.com/repos/dbcli/mycli/releases/475087078/assets{?name,label}",
+  "html_url": "https://github.com/dbcli/mycli/releases/tag/v2.33.1",
+  "id": 475087078,
   "author": {
     "login": "rolandwalker",
     "id": 727482,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAf6F6s4cCY8n",
-  "tag_name": "v2.33.0",
+  "node_id": "RE_kwDOAf6F6s4cUUDm",
+  "tag_name": "v2.33.1",
   "target_commitish": "main",
-  "name": "v2.33.0",
+  "name": "v2.33.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-05T14:27:52Z",
-  "updated_at": "2026-12-05T14:30:01Z",
-  "published_at": "2026-12-05T14:30:01Z",
+  "created_at": "2026-12-09T11:32:31Z",
+  "updated_at": "2026-12-09T11:33:18Z",
+  "published_at": "2026-12-09T11:33:18Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/dbcli/mycli/tarball/v2.33.0",
-  "zipball_url": "https://api.github.com/repos/dbcli/mycli/zipball/v2.33.0",
-  "body": "## What's Changed\r\n* Pass explicit schemas for Polars dataframes based on MySQL field types by @rolandwalker in https://github.com/dbcli/mycli/pull/2486\r\n* Compose transform schema entries for Decimal values, rather than infer by @rolandwalker in https://github.com/dbcli/mycli/pull/2489\r\n* Display DATE and TIME transform scalars by @leninworld in https://github.com/dbcli/mycli/pull/2491\r\n* fix(llm): build /llm schema without GROUP_CONCAT truncation by @pcbeingused33 in https://github.com/dbcli/mycli/pull/2492\r\n* Compose transform schemas with Polars `DataTypes`, not native Python types. by @rolandwalker in https://github.com/dbcli/mycli/pull/2493\r\n* Improve test coverage for the `/delimiter` special command by @rolandwalker in https://github.com/dbcli/mycli/pull/2494\r\n* Use MySQL tokenization for Polars input by @pcbeingused33 in https://github.com/dbcli/mycli/pull/2495\r\n* Clear /llm schema cache on completion refresh by @leninworld in https://github.com/dbcli/mycli/pull/2498\r\n* Update `llm` optional dependency to v0.38 by @rolandwalker in https://github.com/dbcli/mycli/pull/2499\r\n* Update `polars` optional dependency to v2.2.0 by @rolandwalker in https://github.com/dbcli/mycli/pull/2500\r\n* Update `pycryptodomex` dependency to v3.24.2 by @rolandwalker in https://github.com/dbcli/mycli/pull/2501\r\n* Update `sqlglot`/`sqlglotc` dependencies to v30.35.0 by @rolandwalker in https://github.com/dbcli/mycli/pull/2502\r\n* Update `wcwidth` dependency to v0.9.5 by @rolandwalker in https://github.com/dbcli/mycli/pull/2503\r\n* Prepare changelog for release v2.33.0 by @rolandwalker in https://github.com/dbcli/mycli/pull/2504\r\n\r\n\r\n**Full Changelog**: https://github.com/dbcli/mycli/compare/v2.32.3...v2.33.0",
-  "mentions_count": 3
+  "tarball_url": "https://api.github.com/repos/dbcli/mycli/tarball/v2.33.1",
+  "zipball_url": "https://api.github.com/repos/dbcli/mycli/zipball/v2.33.1",
+  "body": "## What's Changed\r\n* Block invalid favorite query names with a clear error by @goul4rt in https://github.com/dbcli/mycli/pull/2496\r\n* Update default LLM model example by @leninworld in https://github.com/dbcli/mycli/pull/2509\r\n* Allow sql-* output formats in myclirc by @farisbasha in https://github.com/dbcli/mycli/pull/2507\r\n* Keep an existing Parquet file when a .> save fails by @waterdoog in https://github.com/dbcli/mycli/pull/2510\r\n* Keep ~/.myclirc intact when saving a favorite fails by @waterdoog in https://github.com/dbcli/mycli/pull/2511\r\n* fix: pass init_command to completion refresh and schema prefetch connections by @pcbeingused33 in https://github.com/dbcli/mycli/pull/2505\r\n* Bump astral-sh/setup-uv from 10.4.0 to 10.4.1 by @dependabot[bot] in https://github.com/dbcli/mycli/pull/2512\r\n* Update the `cli_helpers` dependency to v2.15.7 by @rolandwalker in https://github.com/dbcli/mycli/pull/2513\r\n* Update `rapidfuzz` dependency to v3.14.7 by @rolandwalker in https://github.com/dbcli/mycli/pull/2514\r\n* Update `ruff` dev dependency to v0.17.6 by @rolandwalker in https://github.com/dbcli/mycli/pull/2515\r\n* Don't stringify numeric values in JSONL output formats by @rolandwalker in https://github.com/dbcli/mycli/pull/2516\r\n* Improve test coverage for `packages/dataframes/transform.py` by @rolandwalker in https://github.com/dbcli/mycli/pull/2517\r\n* Prepare changelog for release v2.33.1 by @rolandwalker in https://github.com/dbcli/mycli/pull/2518\r\n\r\n## New Contributors\r\n* @goul4rt made their first contribution in https://github.com/dbcli/mycli/pull/2496\r\n* @farisbasha made their first contribution in https://github.com/dbcli/mycli/pull/2507\r\n* @waterdoog made their first contribution in https://github.com/dbcli/mycli/pull/2510\r\n\r\n**Full Changelog**: https://github.com/dbcli/mycli/compare/v2.33.0...v2.33.1",
+  "mentions_count": 7
 }
