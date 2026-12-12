@@ -14,11 +14,11 @@ x install mycli
 
 ## Code insight
 
-Total: **48,114** lines of code across **178** files in the top 5 languages.
+Total: **48,240** lines of code across **178** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 47,573 | 772 | 11,673 | 167 |
+| Python | 47,699 | 772 | 11,689 | 167 |
 | Gherkin | 239 | 6 | 43 | 8 |
 | Toml | 158 | 1 | 23 | 1 |
 | Fish | 116 | 2 | 14 | 1 |
@@ -47,38 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,011 · **Forks**: 709 · **Open issues**: 757 · **Contributors**: 143
+- **Stars**: 12,012 · **Forks**: 708 · **Open issues**: 757 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 1656 · **Open PRs**: 2 · **Closed issues**: 757 · **Open issues**: 0 · **Commits**: 4370
+- **Releases**: 145 · **Merged PRs**: 1658 · **Open PRs**: 2 · **Closed issues**: 757 · **Open issues**: 0 · **Commits**: 4372
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 9 | 96 | 2 | 14 | 0 | 94 |
-| last60d | 2026-10-12 | 15 | 157 | 2 | 14 | 0 | 159 |
-| 90d | 2026-09-12 | 35 | 275 | 2 | 15 | 0 | 278 |
-| last180d | 2026-06-14 | 73 | 569 | 2 | 27 | 0 | 573 |
-| 360d | 2025-12-16 | 100 | 1027 | 2 | 64 | 0 | 1045 |
-| last720d | 2024-12-21 | 100 | 1205 | 2 | 92 | 0 | 2425 |
-
-## Distribution status
-
-Reported by **80** distros on [repology.org](https://repology.org/project/mycli). **4** are ✅ on the latest upstream release, **65** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.33.1` | ✅ latest |
-| Debian 14 | `2.32.0` | ⚠️ outdated |
-| Debian 13 | `1.31.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.54.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
-| Homebrew | `2.33.1` | ✅ latest |
-| Fedora rawhide | `2.33.0` | ⚠️ outdated |
-| Nix unstable | `2.20.0` | ⚠️ outdated |
-| Alpine edge | `1.66.0` | ⚠️ outdated |
+| 30d | 2026-11-12 | 9 | 93 | 2 | 14 | 0 | 96 |
+| last60d | 2026-10-13 | 15 | 158 | 2 | 14 | 0 | 161 |
+| 90d | 2026-09-13 | 30 | 277 | 2 | 15 | 0 | 280 |
+| last180d | 2026-06-15 | 73 | 570 | 2 | 27 | 0 | 575 |
+| 360d | 2025-12-17 | 100 | 1029 | 2 | 64 | 0 | 1047 |
+| last720d | 2024-12-22 | 100 | 1207 | 2 | 92 | 0 | 2427 |
 
 ## Improve this data
 
@@ -89,4 +73,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:57:19Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:48Z._
