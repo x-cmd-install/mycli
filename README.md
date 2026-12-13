@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.33.1` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Latest**: `v2.33.2` (2026-12-12)
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 12,012 · **Forks**: 708 · **Open issues**: 757 · **Contributors**: 143
+- **Stars**: 12,013 · **Forks**: 708 · **Open issues**: 757 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 145 · **Merged PRs**: 1658 · **Open PRs**: 2 · **Closed issues**: 757 · **Open issues**: 0 · **Commits**: 4372
+- **Releases**: 146 · **Merged PRs**: 1662 · **Open PRs**: 3 · **Closed issues**: 757 · **Open issues**: 0 · **Commits**: 4379
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 9 | 93 | 2 | 14 | 0 | 96 |
-| last60d | 2026-10-13 | 15 | 158 | 2 | 14 | 0 | 161 |
-| 90d | 2026-09-13 | 30 | 277 | 2 | 15 | 0 | 280 |
-| last180d | 2026-06-15 | 73 | 570 | 2 | 27 | 0 | 575 |
-| 360d | 2025-12-17 | 100 | 1029 | 2 | 64 | 0 | 1047 |
-| last720d | 2024-12-22 | 100 | 1207 | 2 | 92 | 0 | 2427 |
+| 30d | 2026-11-13 | 9 | 94 | 3 | 14 | 0 | 78 |
+| last60d | 2026-10-14 | 16 | 160 | 3 | 14 | 0 | 143 |
+| 90d | 2026-09-14 | 31 | 278 | 3 | 15 | 0 | 263 |
+| last180d | 2026-06-16 | 74 | 574 | 3 | 27 | 0 | 555 |
+| 360d | 2025-12-18 | 100 | 1033 | 3 | 64 | 0 | 1047 |
+| last720d | 2024-12-23 | 100 | 1211 | 3 | 92 | 0 | 2434 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:48Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:17:11Z._
