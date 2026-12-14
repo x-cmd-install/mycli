@@ -26,13 +26,13 @@ x install mycli
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.4 / 10**
+总评分: **5.8 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 5/16 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -47,22 +47,22 @@ x install mycli
 
 ## 流行度
 
-- **Star**: 12,013 · **Fork**: 708 · **开放 issue**: 757 · **贡献者**: 143
+- **Star**: 12,014 · **Fork**: 709 · **开放 issue**: 757 · **贡献者**: 143
 
 ## 累计统计
 
-- **发布数**: 146 · **已合并 PR**: 1662 · **开放 PR**: 3 · **已关闭 issue**: 757 · **开放 issue**: 0 · **提交数**: 4379
+- **发布数**: 146 · **已合并 PR**: 1662 · **开放 PR**: 5 · **已关闭 issue**: 757 · **开放 issue**: 0 · **提交数**: 4379
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 9 | 94 | 3 | 14 | 0 | 78 |
-| last60d | 2026-10-14 | 16 | 160 | 3 | 14 | 0 | 143 |
-| 90d | 2026-09-14 | 31 | 278 | 3 | 15 | 0 | 263 |
-| last180d | 2026-06-16 | 74 | 574 | 3 | 27 | 0 | 555 |
-| 360d | 2025-12-18 | 100 | 1033 | 3 | 64 | 0 | 1047 |
-| last720d | 2024-12-23 | 100 | 1211 | 3 | 92 | 0 | 2434 |
+| 30d | 2026-11-14 | 9 | 89 | 5 | 14 | 0 | 78 |
+| last60d | 2026-10-15 | 16 | 154 | 5 | 14 | 0 | 143 |
+| 90d | 2026-09-15 | 31 | 277 | 5 | 15 | 0 | 263 |
+| last180d | 2026-06-17 | 74 | 573 | 5 | 26 | 0 | 555 |
+| 360d | 2025-12-19 | 100 | 1032 | 5 | 64 | 0 | 1047 |
+| last720d | 2024-12-24 | 100 | 1211 | 5 | 92 | 0 | 2434 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ mycli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:17:12Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:01:53Z._

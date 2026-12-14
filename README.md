@@ -26,13 +26,13 @@ Total: **48,240** lines of code across **178** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.4 / 10**
+Overall score: **5.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 5/16 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,013 · **Forks**: 708 · **Open issues**: 757 · **Contributors**: 143
+- **Stars**: 12,014 · **Forks**: 709 · **Open issues**: 757 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 146 · **Merged PRs**: 1662 · **Open PRs**: 3 · **Closed issues**: 757 · **Open issues**: 0 · **Commits**: 4379
+- **Releases**: 146 · **Merged PRs**: 1662 · **Open PRs**: 5 · **Closed issues**: 757 · **Open issues**: 0 · **Commits**: 4379
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 9 | 94 | 3 | 14 | 0 | 78 |
-| last60d | 2026-10-14 | 16 | 160 | 3 | 14 | 0 | 143 |
-| 90d | 2026-09-14 | 31 | 278 | 3 | 15 | 0 | 263 |
-| last180d | 2026-06-16 | 74 | 574 | 3 | 27 | 0 | 555 |
-| 360d | 2025-12-18 | 100 | 1033 | 3 | 64 | 0 | 1047 |
-| last720d | 2024-12-23 | 100 | 1211 | 3 | 92 | 0 | 2434 |
+| 30d | 2026-11-14 | 9 | 89 | 5 | 14 | 0 | 78 |
+| last60d | 2026-10-15 | 16 | 154 | 5 | 14 | 0 | 143 |
+| 90d | 2026-09-15 | 31 | 277 | 5 | 15 | 0 | 263 |
+| last180d | 2026-06-17 | 74 | 573 | 5 | 26 | 0 | 555 |
+| 360d | 2025-12-19 | 100 | 1032 | 5 | 64 | 0 | 1047 |
+| last720d | 2024-12-24 | 100 | 1211 | 5 | 92 | 0 | 2434 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:17:11Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:01:52Z._
