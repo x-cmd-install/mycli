@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,014 · **Forks**: 709 · **Open issues**: 759 · **Contributors**: 144
+- **Stars**: 12,013 · **Forks**: 710 · **Open issues**: 759 · **Contributors**: 144
 
 ## Totals (cumulative)
 
-- **Releases**: 146 · **Merged PRs**: 1663 · **Open PRs**: 7 · **Closed issues**: 757 · **Open issues**: 2 · **Commits**: 4381
+- **Releases**: 146 · **Merged PRs**: 1663 · **Open PRs**: 8 · **Closed issues**: 757 · **Open issues**: 2 · **Commits**: 4381
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 8 | 81 | 7 | 12 | 2 | 79 |
-| last60d | 2026-10-19 | 13 | 142 | 7 | 14 | 2 | 144 |
-| 90d | 2026-09-19 | 27 | 261 | 7 | 15 | 2 | 264 |
-| last180d | 2026-06-21 | 71 | 556 | 7 | 26 | 2 | 556 |
-| 360d | 2025-12-23 | 100 | 1030 | 7 | 64 | 2 | 1048 |
-| last720d | 2024-12-28 | 100 | 1212 | 7 | 92 | 2 | 2436 |
+| 30d | 2026-11-19 | 7 | 77 | 8 | 12 | 2 | 79 |
+| last60d | 2026-10-20 | 13 | 141 | 8 | 14 | 2 | 144 |
+| 90d | 2026-09-20 | 26 | 261 | 8 | 15 | 2 | 264 |
+| last180d | 2026-06-22 | 71 | 553 | 8 | 26 | 2 | 556 |
+| 360d | 2025-12-24 | 100 | 1028 | 8 | 64 | 2 | 1048 |
+| last720d | 2024-12-29 | 100 | 1212 | 8 | 92 | 2 | 2436 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:05:26Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:57Z._
