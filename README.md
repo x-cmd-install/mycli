@@ -14,11 +14,11 @@ x install mycli
 
 ## Code insight
 
-Total: **48,239** lines of code across **178** files in the top 5 languages.
+Total: **48,450** lines of code across **178** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 47,699 | 772 | 11,689 | 167 |
+| Python | 47,910 | 785 | 11,727 | 167 |
 | Gherkin | 239 | 6 | 43 | 8 |
 | Toml | 157 | 1 | 23 | 1 |
 | Fish | 116 | 2 | 14 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.33.2` (2026-12-12)
-- **Last commit**: 2026-12-15
+- **Latest**: `v2.33.3` (2026-12-19)
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 12,013 · **Forks**: 710 · **Open issues**: 759 · **Contributors**: 144
+- **Stars**: 12,013 · **Forks**: 711 · **Open issues**: 759 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 146 · **Merged PRs**: 1663 · **Open PRs**: 8 · **Closed issues**: 757 · **Open issues**: 2 · **Commits**: 4381
+- **Releases**: 147 · **Merged PRs**: 1673 · **Open PRs**: 4 · **Closed issues**: 758 · **Open issues**: 1 · **Commits**: 4393
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 7 | 77 | 8 | 12 | 2 | 79 |
-| last60d | 2026-10-20 | 13 | 141 | 8 | 14 | 2 | 144 |
-| 90d | 2026-09-20 | 26 | 261 | 8 | 15 | 2 | 264 |
-| last180d | 2026-06-22 | 71 | 553 | 8 | 26 | 2 | 556 |
-| 360d | 2025-12-24 | 100 | 1028 | 8 | 64 | 2 | 1048 |
-| last720d | 2024-12-29 | 100 | 1212 | 8 | 92 | 2 | 2436 |
+| 30d | 2026-11-20 | 8 | 87 | 4 | 13 | 1 | 69 |
+| last60d | 2026-10-21 | 14 | 150 | 4 | 15 | 1 | 147 |
+| 90d | 2026-09-21 | 27 | 271 | 4 | 16 | 1 | 262 |
+| last180d | 2026-06-23 | 72 | 556 | 4 | 26 | 1 | 551 |
+| 360d | 2025-12-25 | 100 | 1038 | 4 | 65 | 1 | 1053 |
+| last720d | 2024-12-30 | 100 | 1222 | 4 | 93 | 1 | 2448 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:57Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:47:51Z._
