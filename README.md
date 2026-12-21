@@ -57,12 +57,28 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 87 | 4 | 13 | 1 | 69 |
-| last60d | 2026-10-21 | 14 | 150 | 4 | 15 | 1 | 147 |
-| 90d | 2026-09-21 | 27 | 271 | 4 | 16 | 1 | 262 |
-| last180d | 2026-06-23 | 72 | 556 | 4 | 26 | 1 | 551 |
-| 360d | 2025-12-25 | 100 | 1038 | 4 | 65 | 1 | 1053 |
-| last720d | 2024-12-30 | 100 | 1222 | 4 | 93 | 1 | 2448 |
+| 30d | 2026-11-21 | 8 | 82 | 4 | 13 | 1 | 69 |
+| last60d | 2026-10-22 | 14 | 150 | 4 | 15 | 1 | 147 |
+| 90d | 2026-09-22 | 27 | 269 | 4 | 16 | 1 | 262 |
+| last180d | 2026-06-24 | 72 | 553 | 4 | 26 | 1 | 551 |
+| 360d | 2025-12-26 | 100 | 1038 | 4 | 65 | 1 | 1053 |
+| last720d | 2024-12-31 | 100 | 1222 | 4 | 93 | 1 | 2448 |
+
+## Distribution status
+
+Reported by **81** distros on [repology.org](https://repology.org/project/mycli). **2** are ✅ on the latest upstream release, **68** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.33.2` | ⚠️ outdated |
+| Debian 14 | `2.33.2` | ⚠️ outdated |
+| Debian 13 | `1.31.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.54.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.27.0` | ⚠️ outdated |
+| Homebrew | `2.33.3` | ✅ latest |
+| Fedora rawhide | `2.33.2` | ⚠️ outdated |
+| Nix unstable | `2.20.0` | ⚠️ outdated |
+| Alpine edge | `1.66.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +89,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:47:51Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:19:32Z._
