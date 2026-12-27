@@ -14,15 +14,15 @@ x install mycli
 
 ## Code insight
 
-Total: **49,978** lines of code across **180** files in the top 5 languages.
+Total: **51,745** lines of code across **184** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 49,438 | 855 | 12,068 | 169 |
-| Gherkin | 239 | 6 | 43 | 8 |
+| Python | 51,128 | 940 | 12,455 | 173 |
+| Gherkin | 245 | 6 | 44 | 8 |
 | Toml | 157 | 1 | 23 | 1 |
 | Fish | 116 | 2 | 14 | 1 |
-| Dockerfile | 22 | 0 | 6 | 1 |
+| Sql | 71 | 3 | 68 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.34.0` (2026-12-23)
-- **Last commit**: 2026-12-24
+- **Latest**: `v2.35.0` (2026-12-26)
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 12,012 · **Forks**: 726 · **Open issues**: 762 · **Contributors**: 161
+- **Stars**: 12,012 · **Forks**: 736 · **Open issues**: 763 · **Contributors**: 171
 
 ## Totals (cumulative)
 
-- **Releases**: 148 · **Merged PRs**: 1711 · **Open PRs**: 17 · **Closed issues**: 761 · **Open issues**: 1 · **Commits**: 4447
+- **Releases**: 149 · **Merged PRs**: 1759 · **Open PRs**: 13 · **Closed issues**: 762 · **Open issues**: 1 · **Commits**: 4501
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 8 | 107 | 17 | 12 | 1 | 108 |
-| last60d | 2026-10-26 | 14 | 184 | 17 | 18 | 1 | 186 |
-| 90d | 2026-09-26 | 28 | 297 | 17 | 19 | 1 | 301 |
-| last180d | 2026-06-28 | 73 | 586 | 17 | 29 | 1 | 590 |
-| 360d | 2025-12-30 | 100 | 1072 | 17 | 68 | 1 | 1092 |
-| last720d | 2025-01-04 | 100 | 1260 | 17 | 96 | 1 | 2502 |
+| 30d | 2026-11-27 | 8 | 153 | 13 | 12 | 1 | 138 |
+| last60d | 2026-10-28 | 15 | 225 | 13 | 19 | 1 | 219 |
+| 90d | 2026-09-28 | 28 | 343 | 13 | 20 | 1 | 296 |
+| last180d | 2026-06-30 | 74 | 634 | 13 | 30 | 1 | 621 |
+| 360d | 2026-01-01 | 100 | 1120 | 13 | 69 | 1 | 1130 |
+| last720d | 2025-01-06 | 100 | 1308 | 13 | 96 | 1 | 2556 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mycli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:24Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:32:14Z._
