@@ -2,107 +2,107 @@ about:
   description: "Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes"
   license: BSD-3-Clause
   homepage: http://mycli.net
-  head: 36ae732
+  head: 24493b6
   archived: false
-  latestVersion: "v2.36.0"
-  latestRelease: "v2.36.0"
+  latestVersion: "v2.37.0"
+  latestRelease: "v2.37.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:35:11Z
+  collectedAt: 2027-01-02T05:53:31Z
 timeline:
   created: 2015-04-05
-  lastCommit: 2027-01-01
-  lastVersion: 2026-12-28
-  lastRelease: 2026-12-28
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 
 popularity:
-  star: 12015
+  star: 12014
   watcher: 165
   fork: 749
-  release: 150
-  contributor: 177
-  pullRequest: 1907
+  release: 151
+  contributor: 180
+  pullRequest: 1920
   issue: 763
 language:
-  Python: 2426210
+  Python: 2448529
   Gherkin: 10560
   Shell: 5054
   PLpgSQL: 3978
   Dockerfile: 765
-totalBytes: 2446567
+totalBytes: 2468886
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 8
-    mergedPR: 162
-    openPR: 26
-    closedIssue: 9
-    openIssue: 1
-    commit: 165
+    mergedPR: 173
+    openPR: 22
+    closedIssue: 10
+    openIssue: 0
+    commit: 185
   last60d:
-    since: 2026-11-02
-    release: 15
-    mergedPR: 236
-    openPR: 26
-    closedIssue: 19
-    openIssue: 1
-    commit: 246
-  last90d:
-    since: 2026-10-03
-    release: 27
-    mergedPR: 313
-    openPR: 26
+    since: 2026-11-03
+    release: 16
+    mergedPR: 250
+    openPR: 22
     closedIssue: 20
-    openIssue: 1
-    commit: 323
+    openIssue: 0
+    commit: 266
+  last90d:
+    since: 2026-10-04
+    release: 27
+    mergedPR: 327
+    openPR: 22
+    closedIssue: 21
+    openIssue: 0
+    commit: 343
   last180d:
-    since: 2026-07-05
-    release: 74
-    mergedPR: 640
-    openPR: 26
-    closedIssue: 30
-    openIssue: 1
-    commit: 648
+    since: 2026-07-06
+    release: 75
+    mergedPR: 652
+    openPR: 22
+    closedIssue: 31
+    openIssue: 0
+    commit: 668
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1136
-    openPR: 26
-    closedIssue: 69
-    openIssue: 1
-    commit: 1157
+    mergedPR: 1148
+    openPR: 22
+    closedIssue: 70
+    openIssue: 0
+    commit: 1177
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 1328
-    openPR: 26
-    closedIssue: 95
-    openIssue: 1
-    commit: 2604
+    mergedPR: 1342
+    openPR: 22
+    closedIssue: 96
+    openIssue: 0
+    commit: 2646
 total:
-  release: 150
-  mergedPR: 1780
-  openPR: 26
-  closedIssue: 762
-  openIssue: 1
-  commit: 4550
+  release: 151
+  mergedPR: 1794
+  openPR: 22
+  closedIssue: 763
+  openIssue: 0
+  commit: 4592
 ---
 path: /home/runner/.x-repo/github.com/dbcli/mycli
-collectedAt: 2027-01-01T06:35:14Z
+collectedAt: 2027-01-02T05:53:34Z
 loc:
   Python:
-    code: 51629
-    comments: 958
-    blanks: 12599
-    files: 174
+    code: 52013
+    comments: 974
+    blanks: 12688
+    files: 175
   Gherkin:
     code: 245
     comments: 6
     blanks: 44
     files: 8
   Toml:
-    code: 157
-    comments: 1
-    blanks: 23
+    code: 175
+    comments: 6
+    blanks: 29
     files: 1
   Fish:
     code: 116
@@ -126,19 +126,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 3482
-    blanks: 1495
-    files: 13
+    comments: 3080
+    blanks: 1848
+    files: 21
   Text:
     code: 0
-    comments: 454
-    blanks: 185
+    comments: 457
+    blanks: 184
     files: 6
 total:
-  code: 52330
-  comments: 4915
-  blanks: 14442
-  files: 206
+  code: 52735
+  comments: 4537
+  blanks: 14889
+  files: 215
 ---
 date: "2026-12-28"
 repo:
@@ -238,4 +238,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":501119229,"author":{"login":"rolandwalker","id":727482,"node_id":"MDQ6VXNlcjcyNzQ4Mg==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAf6F6s4d3nj9","tag_name":"v2.36.0","target_commitish":"main","name":"v2.36.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-28T16:03:11Z","updated_at":"2026-12-28T16:04:19Z","published_at":"2026-12-28T16:04:19Z","assets":[],"body":"## What's Changed\r\n* Define statement terminators in one place by @sadiqkhzn in https://github.com/dbcli/mycli/pull/2639\r\n* Keep quotes around names in the config file by @himavanthkar in https://github.com/dbcli/mycli/pull/2641\r\n* Accept only one terminator after a statement by @sadiqkhzn in https://github.com/dbcli/mycli/pull/2643\r\n* Open the Windows console for --warn-batch by @PettingFishV in https://github.com/dbcli/mycli/pull/2645\r\n* Honor quoted delimiters in batch input by @Richyyyyyyyyy in https://github.com/dbcli/mycli/pull/2644\r\n* Keep binary output intact in `$| cmd $> file` by @pcbeingused33 in https://github.com/dbcli/mycli/pull/2629\r\n* Avoid quadratic regex backtracking in completion helpers by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2630\r\n* Avoid quadratic re-tokenizing in batch and /source input by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2632\r\n* Ask before destructive favorite queries run by @likheetshetty in https://github.com/dbcli/mycli/pull/2620\r\n* Speed up file completion in large directories by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2646\r\n* Speed up schema completion refresh and isolate TiDB functions by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2647\r\n* Keep the F2 toggle when completions refresh by @dholakashyap in https://github.com/dbcli/mycli/pull/2648\r\n* Show the right MariaDB Enterprise version by @dholakashyap in https://github.com/dbcli/mycli/pull/2652\r\n* Avoid quadratic redirect scanning on strings with $| or $> by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2631\r\n* Verify the server certificate without a CA option by @dholakashyap in https://github.com/dbcli/mycli/pull/2670\r\n* Don't connect without SSL because of an unknown SSL value by @dholakashyap in https://github.com/dbcli/mycli/pull/2671\r\n* Prepare changelog for release v2.36.0 by @rolandwalker in https://github.com/dbcli/mycli/pull/2674\r\n\r\n## New Contributors\r\n* @PettingFishV made their first contribution in https://github.com/dbcli/mycli/pull/2645\r\n* @Richyyyyyyyyy made their first contribution in https://github.com/dbcli/mycli/pull/2644\r\n* @dholakashyap made their first contribution in https://github.com/dbcli/mycli/pull/2648\r\n\r\n**Full Changelog**: https://github.com/dbcli/mycli/compare/v2.35.0...v2.36.0","mentions_count":9}
+{"id":507129941,"author":{"login":"rolandwalker","id":727482,"node_id":"MDQ6VXNlcjcyNzQ4Mg==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAf6F6s4eOjBV","tag_name":"v2.37.0","target_commitish":"main","name":"v2.37.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-02T01:54:28Z","updated_at":"2027-01-02T01:55:22Z","published_at":"2027-01-02T01:55:22Z","assets":[],"body":"## What's Changed\r\n* Name the bad line when a config file has several by @Atishyy27 in https://github.com/dbcli/mycli/pull/2672\r\n* Read long procedures faster with a custom delimiter by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2665\r\n* Add \"Motivation\" prompt to the pull request template by @rolandwalker in https://github.com/dbcli/mycli/pull/2676\r\n* Restore pager after explorer errors by @metraflaxtech-png in https://github.com/dbcli/mycli/pull/2659\r\n* Keep SSL off with the legacy CA path option by @dholakashyap in https://github.com/dbcli/mycli/pull/2653\r\n* Accept IPv6 addresses with --ssh-jump by @daTuzzo in https://github.com/dbcli/mycli/pull/2663\r\n* Move misplaced changelog entry to pending section by @rolandwalker in https://github.com/dbcli/mycli/pull/2677\r\n* Add a short AI policy doc by @rolandwalker in https://github.com/dbcli/mycli/pull/2690\r\n* More prompting for a hand-written Motivation by @rolandwalker in https://github.com/dbcli/mycli/pull/2691\r\n* Update the `cli_helpers` dependency to v3.2.0 by @rolandwalker in https://github.com/dbcli/mycli/pull/2692\r\n* Use sql.* colors in history search previews by @Malekhalifa in https://github.com/dbcli/mycli/pull/2685\r\n* Skip tokenizing plain completion names by @Ciastekbatak in https://github.com/dbcli/mycli/pull/2686\r\n* Honor custom delimiters in shell redirects and Polars transforms by @kaustubh-dot in https://github.com/dbcli/mycli/pull/2688\r\n* Honor null_string when switching to vertical output by @wycoding in https://github.com/dbcli/mycli/pull/2657\r\n* Stop batch input when /source fails by @daTuzzo in https://github.com/dbcli/mycli/pull/2681\r\n* Move favorite expansion out of sql_utils by @likheetshetty in https://github.com/dbcli/mycli/pull/2654\r\n* Read SQL from standard input as UTF-8 by @Mort1d in https://github.com/dbcli/mycli/pull/2683\r\n* Add a security policy with `SECURITY.md` by @rolandwalker in https://github.com/dbcli/mycli/pull/2694\r\n* Discourage agents from crediting themselves via `AGENTS.md` by @rolandwalker in https://github.com/dbcli/mycli/pull/2695\r\n* Document limitations of the destructive query warning by @rolandwalker in https://github.com/dbcli/mycli/pull/2696\r\n* Doc nit: \"destructive queries\" are not all DDL by @rolandwalker in https://github.com/dbcli/mycli/pull/2697\r\n* Doc nit: update myclirc permalink in `SECURITY.md` by @rolandwalker in https://github.com/dbcli/mycli/pull/2698\r\n* Let --local-infile=false override default_local_infile by @kaustubh-dot in https://github.com/dbcli/mycli/pull/2693\r\n* Complete backticked names across spaces by @BakulBd in https://github.com/dbcli/mycli/pull/2626\r\n* Keep user variables out of stored procedure block tracking by @rolandwalker in https://github.com/dbcli/mycli/pull/2699\r\n* Reject invalid boolean values for myclirc config options by @kaustubh-dot in https://github.com/dbcli/mycli/pull/2700\r\n* Adopt towncrier to manage changelog entries by @rolandwalker in https://github.com/dbcli/mycli/pull/2701\r\n* Prepare changelog for release v2.37.0 by @rolandwalker in https://github.com/dbcli/mycli/pull/2702\r\n\r\n## New Contributors\r\n* @Atishyy27 made their first contribution in https://github.com/dbcli/mycli/pull/2672\r\n* @metraflaxtech-png made their first contribution in https://github.com/dbcli/mycli/pull/2659\r\n* @daTuzzo made their first contribution in https://github.com/dbcli/mycli/pull/2663\r\n* @Malekhalifa made their first contribution in https://github.com/dbcli/mycli/pull/2685\r\n* @kaustubh-dot made their first contribution in https://github.com/dbcli/mycli/pull/2688\r\n* @wycoding made their first contribution in https://github.com/dbcli/mycli/pull/2657\r\n* @Mort1d made their first contribution in https://github.com/dbcli/mycli/pull/2683\r\n* @BakulBd made their first contribution in https://github.com/dbcli/mycli/pull/2626\r\n\r\n**Full Changelog**: https://github.com/dbcli/mycli/compare/v2.36.0...v2.37.0","mentions_count":12}
